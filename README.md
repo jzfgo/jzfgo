@@ -2,7 +2,7 @@
 # whoami
 
 Javier Zapata — developer, tech lead, recovering designer.
-20 years of shipping things. Still learning. Still shipping.
+20 years of shipping things. Still learning.
 
 # The details others skip are usually the ones that matter.
 # I lead by example. Occasionally by well-placed sarcasm.
