@@ -10,3 +10,5 @@ not just software that technically works.
 # The details others skip are usually the ones that matter.
 # I lead by example. Occasionally by well-placed sarcasm.
 ```
+
+More about my work, projects and writing: [javi.io](https://javi.io/en/)
